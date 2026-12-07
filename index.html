@@ -6,20 +6,69 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <script type="module" src="/src/main.ts" defer></script>
-    <link rel="stylesheet" href="src/style.css">
+    <link rel="stylesheet" href="src/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
 
     <title>Despesas TS</title>
   </head>
   <body>
-    
     <header>
-      
+      <h1>Despesas TS</h1>
     </header>
-  
-    <main>
 
-    </main>  
-    
-    
+    <main>
+      <div class="boxReceitas">
+        <div class="contBalanco">
+          <h3>Balanço Total</h3>
+          <span class="total">0</span>
+        </div>
+        <div class="contBalanco">
+          <h3>Saida</h3>
+          <span class="saida">0</span>
+        </div>
+        <div class="contBalanco">
+          <h3>Entrada</h3>
+          <span class="receita">0</span>
+        </div>
+      </div>
+
+      <div class="boxEntrada">
+        <div class="boxInputs">
+          <input
+            class="inputRecebe nomeInput"
+            type="text"
+            placeholder="Entre com o nome da entrada ou saida"
+          />
+          <input
+            class="inputRecebe valorInput"
+            type="number"
+            placeholder="Entre com o valor da saida ou entrada"
+          />
+        </div>
+
+        <button class="btnRegistrar">Registrar</button>
+      </div>
+
+      <div class="boxRegistro">
+        <div class="contRegistro">
+          <h3>Nome da Despesa</h3>
+          <span class="spanRegistro"
+            >RS<span class="saida">XX,XX</span>
+            <button class="btnRemover"><i class="bi bi-x-lg"></i></button
+          ></span>
+        </div>
+
+        <div class="contRegistro">
+          <h3>Nome da Receita</h3>
+          <span class="spanRegistro"
+            >RS<span class="receita">XX,XX</span
+            ><button class="btnRemover"><i class="bi bi-x-lg"></i></button
+          ></span>
+        </div>
+      </div>
+    </main>
   </body>
 </html>

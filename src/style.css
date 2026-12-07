@@ -1,5 +1,151 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  color: #fff;
+}
+
+body {
+  background-color: #1a1a1a;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  text-shadow: 1px 1px 1px #f5f5f5;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 90%;
+  margin: auto;
+  min-height: 40vh;
+  gap: 20px;
+}
+
+.boxEntrada, .boxReceitas {
+  margin: 0 auto;
+  padding: 20px;
+  width: 70%;
+  height: 100%;
+  background-color: #333;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.boxReceitas{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.contBalanco{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  background-color: #555555;
+  padding: 10px;
+  border-radius: 10px;
+  min-width: 150px;
+}
+
+.saida{
+  color: #991c1c;
+}
+
+.receita{
+  color: #1c991c;
+}
+
+.boxInputs {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.inputRecebe {
+  background-color: #1a1a1a;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.nomeInput {
+  flex: 1;
+}
+
+.btnRegistrar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 2px #999;
+  transition: box-shadow 0.1s ease-in-out, transform 0.1s ease-in-out;
+}
+
+.btnRegistrar:hover {
+  background-color: #45a049;
+  transform: translateY(2px);
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.boxRegistro{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  margin: auto;
+  width: 80%;
+}
+
+.contRegistro{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  background-color: #555555;
+  padding: 10px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.btnRemover{
+  padding: 5px 10px;
+  background-color: #f44336;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 2px #999;
+  transition: box-shadow 0.1s ease-in-out, transform 0.1s ease-in-out;
+}
+
+.spanRegistro{
+  display: flex;
+  gap: 10px; 
+  align-items: center;
+}
+
+.btnRemover:hover {
+  background-color: #da190b;
+  transform: translateY(2px);
+  box-shadow: none;
+  cursor: pointer;
 }
