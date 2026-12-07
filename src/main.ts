@@ -114,6 +114,8 @@ function remover(event : Event){
   saldo = saldo.filter((el) => el.id != idRemove)
 
   box?.remove()
+
+  atualizarValores()
 }
 
 btnRegistrar?.addEventListener('click', registrar)

@@ -20,7 +20,7 @@ main {
   display: flex;
   justify-content: center;
   flex-direction: column;
-  width: 90%;
+  min-width: 90%;
   margin: auto;
   min-height: 40vh;
   gap: 20px;
@@ -29,8 +29,8 @@ main {
 .boxEntrada, .boxReceitas {
   margin: 0 auto;
   padding: 20px;
-  width: 70%;
-  height: 100%;
+  min-width: 70%;
+  min-height: 100%;
   background-color: #333;
   border-radius: 10px;
   display: flex;
@@ -69,7 +69,7 @@ main {
 .boxInputs {
   display: flex;
   align-items: center;
-  width: 100%;
+  min-width: 100%;
   justify-content: center;
   gap: 10px;
   flex: 1;
@@ -114,7 +114,7 @@ main {
   flex-direction: column;
   gap: 10px;
   margin: auto;
-  width: 80%;
+  min-width: 80%;
 }
 
 .contRegistro{
@@ -125,7 +125,7 @@ main {
   background-color: #555555;
   padding: 10px;
   border-radius: 10px;
-  width: 100%;
+  min-width: 100%;
 }
 
 .btnRemover{
@@ -148,4 +148,11 @@ main {
   transform: translateY(2px);
   box-shadow: none;
   cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .boxEntrada, .boxReceitas, .boxInputs, .contRegistro {
+    min-width: 90%;
+    flex-direction: column;
+  }
 }
