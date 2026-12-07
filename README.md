@@ -5,16 +5,16 @@ Uma pequena aplicação desenvolvida em uma tarde para controle de receitas e de
 ## Instalação
 
 ```
-cd Despesas TS
+cd Despesas-TS
 npm install
 npm run dev
 ```
 
 ## Tecnologias
 
-Vite - Ambiente Utilizado
-Typescript - linguagem principal
-HTML5 - linguagem de marcação
+Vite - Ambiente Utilizado |
+Typescript - linguagem principal |
+HTML5 - linguagem de marcação |
 CSS3 - Estilização
 
 ## Autor
